@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1045346610015",
+    "project_id": "playwayk-9861c",
+    "storage_bucket": "playwayk-9861c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045346610015:android:d61bb8d029300f442ea4ea",
+        "android_client_info": {
+          "package_name": "com.orbitlabbs.playwayk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045346610015-7ntq0liblp3elfrtilfgn01eo7imtaul.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.orbitlabbs.playwayk",
+            "certificate_hash": "a9b792c949e3bd79d217bbb32928468bdbfbaa2e"
+          }
+        },
+        {
+          "client_id": "1045346610015-036kr1i189mnofqhon4ai1ks7bqb4mt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-PrHSwDJhioab7lm9rBDZjR_qoZ6y2z4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045346610015-036kr1i189mnofqhon4ai1ks7bqb4mt5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1045346610015-ipieg2o3lbvqrfbleq05sivv0ugrr28u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.orbitlabbs.playwayk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
